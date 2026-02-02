@@ -95,7 +95,7 @@ plt.bar(models, accuracies)
 plt.grid()
 plt.show()
 
-# Experimental Design Philosophy
+## Experimental Design Philosophy
 
 Same dataset
 
@@ -106,7 +106,7 @@ Same evaluation metrics
 
 This isolates the effect of each algorithm and enables fair comparison.
 
-# Key Observations
+## Key Observations
 
 Tree-based and ensemble models tend to achieve high accuracy.
 
@@ -116,7 +116,7 @@ Neural networks require careful tuning to outperform classical models.
 
 Simpler models can still be highly effective on structured medical data.
 
-# What I Learned
+## What I Learned
 
 Practical comparison of classical ML algorithms
 
@@ -126,14 +126,14 @@ Trade-offs between model complexity and interpretability
 
 How evaluation metrics reflect different aspects of performance
 
-📂 Project Structure
+## Project Structure
 Breast-Cancer-ML-Models/
 │
 ├── main.py
 ├── README.md
 └── requirements.txt
 
-# Technologies Used
+## Technologies Used
 
 Python
 
@@ -143,7 +143,7 @@ Matplotlib
 
 NumPy
 
-# Future Improvements
+## Future Improvements
 
 Add cross-validation
 
